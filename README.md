@@ -123,9 +123,3 @@ The generated CSV contains the following fields:
 - The pipeline currently selects the first FASTQ file for alignment. It does not yet implement paired-end read alignment.
 - Variant calls are computational predictions and require appropriate downstream filtering and interpretation.
 - This pipeline is intended for bioinformatics learning and research purposes, not clinical diagnosis.
-
-## Author
-
-**[Your Name]**
-
-Bioinformatics | Computational Biology | Genomics
