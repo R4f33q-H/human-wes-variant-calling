@@ -70,7 +70,7 @@ Python dependencies are listed in `requirements.txt`.
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone <\>
 cd Human-WES-Variant-Calling
 ```
 
